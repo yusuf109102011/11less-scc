@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="c20305d9-ffb6-45ba-a43e-52f1216f0066" name="Default Changelist" comment="" />
+    <list default="true" id="c20305d9-ffb6-45ba-a43e-52f1216f0066" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/style/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/style/style.css" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -17,7 +21,11 @@
       </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
   <component name="ProjectId" id="3COCxObz7PFuyGS8cb7x0qEhX9b" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showExcludedFiles" value="true" />
@@ -37,10 +45,10 @@
     <property name="node.js.selected.package.tslint" value="(autodetect)" />
   </component>
   <component name="RecentsManager">
-    <key name="CopyFile.RECENT_KEYS">
+    <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Студент\Desktop\yusuf\JS\11less\img" />
     </key>
-    <key name="MoveFile.RECENT_KEYS">
+    <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Студент\Desktop\yusuf\JS\11less\img" />
     </key>
   </component>
@@ -55,7 +63,10 @@
       <option name="presentableId" value="Default" />
       <updated>1776247474671</updated>
       <workItem from="1776247476004" duration="27000" />
-      <workItem from="1776247530418" duration="7667000" />
+      <workItem from="1776247530418" duration="8042000" />
+      <workItem from="1776421632337" duration="4000" />
+      <workItem from="1776653794586" duration="5000" />
+      <workItem from="1776679769807" duration="4366000" />
     </task>
     <servers />
   </component>
